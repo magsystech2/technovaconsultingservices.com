@@ -16,7 +16,7 @@ export const site = {
   linkedin: null as Fact, // full https:// address
   equalOpportunity: null as Fact, // approved equal opportunity statement
   resumeRetention: "12 months" as Fact, // chosen 2026-12-28; change here if the expert check says otherwise
-  privacyDate: null as Fact, // date the privacy page was approved
+  privacyDate: "December 29, 2026" as Fact, // shown on the privacy page as "Last updated"
 };
 
 // Real quotes only, with written permission. Example: { quote: "…", name: "…", role: "…, …" }
